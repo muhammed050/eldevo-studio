@@ -45,7 +45,7 @@
     "header.cta": { ar: "ابدأ مشروعك", en: "Start a project" },
     "menu.open": { ar: "فتح القائمة", en: "Open menu" },
     "menu.close": { ar: "إغلاق القائمة", en: "Close menu" },
-    "lang.toggle": { ar: "Switch to English", en: "التبديل إلى العربية" },
+    "lang.toggle": { ar: "ع / EN — التبديل إلى الإنجليزية", en: "ع / EN — Switch to Arabic" },
 
     "hero.availability": {
       ar: "متاح لمشروعين جديدين",

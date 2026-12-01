@@ -4,7 +4,7 @@ The portfolio and service site for **eldevo** — the independent studio of Muha
 
 ## Live
 
-- Production: https://eldevo-studio.vercel.app
+- Production: https://eldevo.com
 - Repository: https://github.com/muhammed050/eldevo-studio
 
 ## Stack

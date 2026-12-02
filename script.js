@@ -7,7 +7,7 @@
   "use strict";
 
   const PHONE = "905374249922";
-  const EMAIL = "dakarlem70@gmail.com";
+  const EMAIL = "dakarle70@gmail.com";
   const root = document.documentElement;
 
   const translations = {

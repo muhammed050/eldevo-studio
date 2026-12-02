@@ -46,4 +46,4 @@ npx vercel deploy --prod
 ## Contact
 
 - WhatsApp: [+90 537 424 99 22](https://wa.me/905374249922)
-- Email: [dakarlem70@gmail.com](mailto:dakarlem70@gmail.com)
+- Email: [dakarle70@gmail.com](mailto:dakarle70@gmail.com)
